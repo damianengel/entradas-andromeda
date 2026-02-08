@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrómeda Venta de Entradas</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+
+
+<body>
+
+    <header class="Barra-Superior">
+        <h1 class="texto-header"><a href="index.html">ANDRÓMEDA</a></h1>
+        <span class="header-sub">COSMIC NIGHT</span>
+        <a href="consultas.html" class="link-consultas">Consultas</a>
+    </header>
+
+    <main class="main">
+        
+        <section class="evento">
+            <div class="evento-contenedor">
+
+                <div class="evento-imagen">
+                    <img src="images/logo-andromeda.png" alt="Andrómeda">
+                </div>
+            
+            </div>
+            <div class="evento-info">
+                <div class="evento-titulo">
+                    <h2>ANDRÓMEDA:</h2>
+                </div>
+
+                <ul class="evento-lista">
+                    <li>
+                        <img src="images/calendar.png">
+                         <span><strong>Fecha:</strong> 04/07/2026</span>
+                    </li>
+                    <li>
+                        <img src="images/reloj.png">
+                        <span><strong>Hora:</strong> 01:30 hs</span>
+                    </li>
+
+                    <li>
+                        <img src="images/location.png">
+                        <span><strong>Lugar:</strong> Concordia, Entre Ríos.</span>
+                    </li>
+
+                    <li>
+                        <img src="images/setting.png">
+                        <span><strong>Producción:</strong> Privada.</span>
+                    </li>
+                </ul>
+
+                <p class="evento-desc">
+                    Andrómeda está Llegando a la Tierra... 
+                        Reservá Tus Entradas.
+                    
+                </p>
+        </div>
+    
+        
+
+  
+    </section>
+    
+    <div class="separador-horizontal"></div> 
+
+<section class="entradas">
+  <div class="entradas-card">
+
+    <h3 class="entradas-titulo">Entradas</h3>
+
+    <div class="entrada-item" data-id="preventa_con_colectivo">
+      <div class="entrada-info">
+        <span class="entrada-nombre">Pre-Venta (Con Colectivo)</span>
+        <span class="entrada-precio">$14.000</span>
+      </div>
+      <div class="entrada-contador">
+        <button>-</button>
+        <span>0</span>
+        <button>+</button>
+      </div>
+    </div>
+
+    
+    <div class="entrada-item" data-id="preventa_sin_colectivo">
+      <div class="entrada-info">
+        <span class="entrada-nombre">Pre-Venta (Sin Colectivo)</span>
+        <span class="entrada-precio">$13.000</span>
+      </div>
+      <div class="entrada-contador">
+        <button>-</button>
+        <span>0</span>
+        <button>+</button>
+      </div>
+    </div>
+
+    
+    <div class="entrada-item" data-id="primera_con_colectivo">
+      <div class="entrada-info">
+        <span class="entrada-nombre">Primera Tanda (Con Colectivo)</span>
+        <span class="entrada-precio">$16.000</span>
+      </div>
+      <div class="entrada-contador">
+        <button>-</button>
+        <span>0</span>
+        <button>+</button>
+      </div>
+    </div>
+
+    
+    <div class="entrada-item" data-id="primera_sin_colectivo">
+      <div class="entrada-info">
+        <span class="entrada-nombre">Primera Tanda (Sin Colectivo)</span>
+        <span class="entrada-precio">$15.000</span>
+      </div>
+      <div class="entrada-contador">
+        <button>-</button>
+        <span>0</span>
+        <button>+</button>
+      </div>
+    </div>
+
+    <div class="resumen-total">
+      <span>Total (todo incluido):</span>
+      <span class="precio">$ 0</span>
+    </div>
+  
+    <button class="boton-comprar">Comprar</button>
+
+  </div>
+</section>
+    </main>
+
+<footer class="footer-simple">
+  <span>Andrómeda</span>
+  <span class="separador-vert"></span>
+  <a href="https://www.instagram.com/andromeda_cdia"
+     target="_blank"
+     class="instagram-link">
+    <img src="images/instagram.png" alt="Instagram Andrómeda">
+  </a>
+
+</footer>
+
+
+<div id="modal-mail" class="modal hidden">
+  <div class="modal-card">
+    <h3>Ingresá tu mail</h3>
+    <p>Ahí te vamos a enviar tus entradas 🎟️</p>
+
+<input 
+  type="email" 
+  id="email" 
+  placeholder="tu@email.com"
+  autocomplete="email"
+>
+
+<input 
+  type="email" 
+  id="emailConfirm" 
+  placeholder="confirmar email"
+  autocomplete="email"
+>
+
+    <span id="mail-error" class="error"></span>
+
+    <button id="btn-ir-pagar">Ir a pagar</button>
+    <button class="btn-cancelar" onclick="cerrarModal()">Cancelar</button>
+  </div>
+</div>
+
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

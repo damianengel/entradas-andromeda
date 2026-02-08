@@ -1,0 +1,9 @@
+# Firebase / keys (si en el futuro agregás privadas)
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Node (por si más adelante)
+node_modules/
